@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vishnu Kanumuri · Senior Data Engineer</title>
+<title>Vishnu Kanumuri · AWS Data Engineer</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -23,9 +23,9 @@
     --glow: 0 0 40px rgba(0,229,160,0.08);
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+ 
   html { scroll-behavior: smooth; }
-
+ 
   body {
     font-family: 'Sora', sans-serif;
     background: var(--bg);
@@ -33,7 +33,7 @@
     overflow-x: hidden;
     line-height: 1.7;
   }
-
+ 
   /* ── GRID TEXTURE ── */
   body::before {
     content: '';
@@ -46,7 +46,7 @@
     pointer-events: none;
     z-index: 0;
   }
-
+ 
   /* ── NAV ── */
   nav {
     position: fixed;
@@ -78,7 +78,7 @@
     transition: color 0.2s;
   }
   .nav-links a:hover { color: var(--accent); }
-
+ 
   /* ── HERO ── */
   #hero {
     position: relative;
@@ -89,7 +89,7 @@
     overflow: hidden;
     z-index: 1;
   }
-
+ 
   .hero-orb {
     position: absolute;
     border-radius: 50%;
@@ -106,9 +106,9 @@
     background: radial-gradient(circle, rgba(0,184,255,0.08) 0%, transparent 70%);
     bottom: 0; left: 200px;
   }
-
+ 
   .hero-content { position: relative; z-index: 2; max-width: 760px; }
-
+ 
   .hero-badge {
     display: inline-flex;
     align-items: center;
@@ -135,7 +135,7 @@
     0%, 100% { opacity: 1; transform: scale(1); }
     50% { opacity: 0.5; transform: scale(0.8); }
   }
-
+ 
   .hero-name {
     font-family: 'DM Serif Display', serif;
     font-size: clamp(3rem, 7vw, 5.5rem);
@@ -145,7 +145,7 @@
     margin-bottom: 0.5rem;
   }
   .hero-name span { color: var(--accent); font-style: italic; }
-
+ 
   .hero-title {
     font-family: 'DM Mono', monospace;
     font-size: clamp(0.9rem, 1.8vw, 1.1rem);
@@ -153,7 +153,7 @@
     letter-spacing: 0.05em;
     margin-bottom: 2rem;
   }
-
+ 
   .hero-summary {
     font-size: 1.05rem;
     font-weight: 300;
@@ -162,7 +162,7 @@
     line-height: 1.8;
     margin-bottom: 3rem;
   }
-
+ 
   .hero-stats {
     display: flex;
     gap: 3rem;
@@ -182,7 +182,7 @@
     letter-spacing: 0.1em;
     margin-top: 4px;
   }
-
+ 
   .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
   .btn-primary {
     display: inline-flex;
@@ -218,7 +218,7 @@
     cursor: pointer;
   }
   .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
-
+ 
   /* ── TECH TICKER ── */
   .ticker-wrap {
     position: relative;
@@ -251,7 +251,7 @@
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
   }
-
+ 
   /* ── SECTIONS ── */
   section {
     position: relative;
@@ -260,7 +260,7 @@
     max-width: 1200px;
     margin: 0 auto;
   }
-
+ 
   .section-label {
     font-family: 'DM Mono', monospace;
     font-size: 0.7rem;
@@ -282,7 +282,7 @@
     max-width: 560px;
     margin-bottom: 3.5rem;
   }
-
+ 
   /* ── EXPERIENCE TIMELINE ── */
   .timeline {
     position: relative;
@@ -399,7 +399,7 @@
     color: var(--accent3);
     border-color: rgba(124,108,255,0.15);
   }
-
+ 
   /* ── SKILLS ── */
   .skills-grid {
     display: grid;
@@ -445,7 +445,7 @@
     font-family: 'DM Mono', monospace;
     letter-spacing: 0.04em;
   }
-
+ 
   /* ── PROJECTS ── */
   .projects-grid {
     display: grid;
@@ -502,7 +502,7 @@
     font-weight: 500;
     margin-bottom: 1.25rem;
   }
-
+ 
   /* ── CONTACT ── */
   .contact-grid {
     display: grid;
@@ -531,7 +531,7 @@
   .contact-detail { }
   .contact-detail-label { font-size: 0.7rem; color: var(--text3); text-transform: uppercase; letter-spacing: 0.1em; }
   .contact-detail-val { font-size: 0.9rem; color: var(--text); margin-top: 2px; }
-
+ 
   .contact-form {
     background: var(--bg2);
     border: 1px solid var(--border);
@@ -554,7 +554,7 @@
   }
   .form-input:focus, .form-textarea:focus { border-color: var(--accent); }
   .form-textarea { resize: vertical; min-height: 120px; }
-
+ 
   /* ── FOOTER ── */
   footer {
     border-top: 1px solid var(--border);
@@ -571,7 +571,7 @@
   .footer-links { display: flex; gap: 1.5rem; }
   .footer-links a { font-size: 0.78rem; color: var(--text3); text-decoration: none; transition: color 0.2s; }
   .footer-links a:hover { color: var(--accent); }
-
+ 
   /* ── ANIMATIONS ── */
   .fade-in {
     opacity: 0;
@@ -582,7 +582,7 @@
     opacity: 1;
     transform: translateY(0);
   }
-
+ 
   @media (max-width: 768px) {
     nav { padding: 1rem 1.5rem; }
     .nav-links { display: none; }
@@ -598,7 +598,7 @@
 </style>
 </head>
 <body>
-
+ 
 <!-- NAV -->
 <nav>
   <div class="nav-logo">VK · Data Engineer</div>
@@ -609,22 +609,22 @@
     <a href="#contact">Contact</a>
   </div>
 </nav>
-
+ 
 <!-- HERO -->
 <section id="hero" style="max-width:100%; padding-top:8rem;">
   <div class="hero-orb hero-orb-1"></div>
   <div class="hero-orb hero-orb-2"></div>
   <div class="hero-content">
-    <div class="hero-badge">Available for new opportunities</div>
+    <div class="hero-badge">Open to immediate engagement</div>
     <h1 class="hero-name">Vishnuvardhan<br><span>Kanumuri</span></h1>
-    <p class="hero-title">Senior Data Engineer · Cloud &amp; Real-Time Analytics · Austin, TX</p>
+    <p class="hero-title">AWS Data Engineer · Cloud &amp; Real-Time Analytics · Austin, TX</p>
     <p class="hero-summary">
       Building production-grade data pipelines, real-time streaming systems, and cloud platforms
-      that power healthcare decisions at scale. 4+ years turning raw data into reliable infrastructure.
+      that power healthcare decisions at scale. 5+ years turning raw data into reliable infrastructure.
     </p>
     <div class="hero-stats">
       <div class="stat-item">
-        <div class="stat-num">4+</div>
+        <div class="stat-num">5+</div>
         <div class="stat-label">Years Experience</div>
       </div>
       <div class="stat-item">
@@ -646,7 +646,7 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- TECH TICKER -->
 <div class="ticker-wrap">
   <div class="ticker-track">
@@ -668,6 +668,9 @@
     <span class="ticker-item"><span class="ticker-dot">·</span> Scala</span>
     <span class="ticker-item"><span class="ticker-dot">·</span> Claude MCP</span>
     <span class="ticker-item"><span class="ticker-dot">·</span> Anthropic API</span>
+    <span class="ticker-item"><span class="ticker-dot">·</span> dbt</span>
+    <span class="ticker-item"><span class="ticker-dot">·</span> GitHub Actions</span>
+    <span class="ticker-item"><span class="ticker-dot">·</span> Microsoft Fabric</span>
     <!-- Duplicate for seamless loop -->
     <span class="ticker-item"><span class="ticker-dot">·</span> Apache Kafka</span>
     <span class="ticker-item"><span class="ticker-dot">·</span> Amazon Kinesis</span>
@@ -687,34 +690,39 @@
     <span class="ticker-item"><span class="ticker-dot">·</span> Scala</span>
     <span class="ticker-item"><span class="ticker-dot">·</span> Claude MCP</span>
     <span class="ticker-item"><span class="ticker-dot">·</span> Anthropic API</span>
+    <span class="ticker-item"><span class="ticker-dot">·</span> dbt</span>
+    <span class="ticker-item"><span class="ticker-dot">·</span> GitHub Actions</span>
+    <span class="ticker-item"><span class="ticker-dot">·</span> Microsoft Fabric</span>
   </div>
 </div>
-
+ 
 <!-- EXPERIENCE -->
 <section id="experience">
   <p class="section-label fade-in">Career Timeline</p>
   <h2 class="section-title fade-in">Experience</h2>
   <p class="section-sub fade-in">Building data infrastructure in healthcare — from real-time streaming to large-scale ETL.</p>
-
+ 
   <div class="timeline">
-
+ 
     <!-- Integris -->
     <div class="tl-item fade-in">
       <div class="tl-date">
-        <span class="tl-period">Jan 2024 — Present</span>
+        <span class="tl-period">Jan 2024 — Aug 2026</span>
       </div>
-      <div class="tl-dot current"></div>
+      <div class="tl-dot"></div>
       <div class="tl-body">
-        <div class="tl-company">Integris Health</div>
-        <div class="tl-role">Senior Data Engineer · Real-Time Analytics</div>
+        <div class="tl-company">Integris Health · Contract</div>
+        <div class="tl-role">AWS Data Engineer · Real-Time Analytics</div>
         <div class="tl-location">📍 Oklahoma City, OK → Austin, TX</div>
         <ul class="tl-highlights">
           <li>Designed a real-time patient event ingestion pipeline using Kafka + Kinesis, processing ADT events from multiple hospital facilities into a centralized AWS analytics layer.</li>
-          <li>Built PySpark streaming jobs on AWS EMR to enrich raw HL7/ADT streams — patient cohort classification, length-of-stay tracking, readmission risk flagging.</li>
+          <li>Built PySpark/Databricks streaming jobs on AWS EMR to enrich raw HL7/ADT streams, organizing data into Bronze/Silver/Gold Medallion layers with fault-tolerant, idempotent ingestion.</li>
+          <li>Implemented multi-stage data quality validation and Change Data Capture (CDC)-based ingestion, managing schema evolution across upstream systems without downstream disruption.</li>
           <li>Implemented a partitioned S3 Data Lake with Glue-cataloged tables and Athena support, reducing ad-hoc query times across multi-terabyte datasets.</li>
-          <li>Developed Lambda functions triggered by Kinesis to route events to DynamoDB (operational) and Redshift (analytics).</li>
-          <li>Established CloudWatch alerting for stream lag, processing failures, and SLA breaches — enabling proactive issue resolution before clinical reports were impacted.</li>
-          <li>Designed Snowflake ELT pipelines via Azure Data Factory consolidating structured reporting data for executive dashboards.</li>
+          <li>Designed star-schema Snowflake warehouses with SCD handling, clustering keys, and materialized views — consolidating reporting data via Azure Data Factory and cutting dashboard query time from 45–60s to 3–5s, with ~30% lower warehouse compute costs.</li>
+          <li>Built production Apache Airflow DAGs on AWS MWAA with dynamic task mapping, conditional branching, retry logic, and SLA alerting across multi-source pipelines.</li>
+          <li>Developed Lambda functions triggered by Kinesis to route events to DynamoDB (operational) and Redshift (analytics), with CloudWatch alerting on stream lag and processing failures.</li>
+          <li>Maintained CI/CD pipelines using GitHub Actions, Docker, and Kubernetes on EKS; built agentic workflows using the Anthropic API for pipeline scaffolding, data quality diagnostics, and documentation generation.</li>
           <li>Applied HIPAA-compliant data handling throughout: PHI masking, field-level encryption, role-based IAM access policies.</li>
         </ul>
         <div class="tl-tags">
@@ -724,13 +732,15 @@
           <span class="tag">AWS EMR</span>
           <span class="tag">S3 Data Lake</span>
           <span class="tag blue">Snowflake</span>
-          <span class="tag blue">Airflow</span>
+          <span class="tag blue">Airflow / MWAA</span>
+          <span class="tag blue">GitHub Actions</span>
           <span class="tag purple">HIPAA</span>
           <span class="tag purple">HL7/ADT</span>
+          <span class="tag purple">Anthropic API</span>
         </div>
       </div>
     </div>
-
+ 
     <!-- Humana -->
     <div class="tl-item fade-in">
       <div class="tl-date">
@@ -748,6 +758,8 @@
           <li>Developed real-time ingestion pipelines for fraud signal feeds using Kafka + Flink for low-latency claims fraud detection.</li>
           <li>Containerized ETL apps with Docker and deployed via Kubernetes on EKS, integrated into CI/CD pipelines for repeatable auditable releases.</li>
           <li>Designed Snowflake star schema models for actuarial and compliance reporting, enabling self-service analytics.</li>
+          <li>Developed REST API integrations for external source system ingestion with authentication, rate limiting, and schema change detection.</li>
+          <li>Enforced code review standards and mentored junior engineers on distributed pipeline design and best practices.</li>
         </ul>
         <div class="tl-tags">
           <span class="tag">AWS Glue</span>
@@ -760,7 +772,7 @@
         </div>
       </div>
     </div>
-
+ 
     <!-- Chickasaw -->
     <div class="tl-item fade-in">
       <div class="tl-date">
@@ -786,8 +798,8 @@
         </div>
       </div>
     </div>
-
-    <!-- Education -->
+ 
+    <!-- Education - M.S. -->
     <div class="tl-item fade-in">
       <div class="tl-date">
         <span class="tl-period">Aug 2023 — Dec 2024</span>
@@ -799,17 +811,54 @@
         <div class="tl-location">📍 Edmond, OK</div>
       </div>
     </div>
-
+ 
+    <!-- Education - B.S. -->
+    <div class="tl-item fade-in">
+      <div class="tl-date">
+        <span class="tl-period">Aug 2018 — Apr 2022</span>
+      </div>
+      <div class="tl-dot"></div>
+      <div class="tl-body">
+        <div class="tl-company">Guru Nanak Institute Technical Campus</div>
+        <div class="tl-role">B.Tech. Computer Science</div>
+        <div class="tl-location">📍 Hyderabad, Telangana, India</div>
+      </div>
+    </div>
+ 
+    <!-- Certification -->
+    <div class="tl-item fade-in">
+      <div class="tl-date">
+        <span class="tl-period">May 2026</span>
+      </div>
+      <div class="tl-dot"></div>
+      <div class="tl-body">
+        <div class="tl-company">Anthropic</div>
+        <div class="tl-role">Certification · Model Context Protocol: Advanced Topics</div>
+      </div>
+    </div>
+ 
+    <!-- Certification -->
+    <div class="tl-item fade-in">
+      <div class="tl-date">
+        <span class="tl-period">2026</span>
+      </div>
+      <div class="tl-dot"></div>
+      <div class="tl-body">
+        <div class="tl-company">Anthropic</div>
+        <div class="tl-role">Certification · Claude Code 101</div>
+      </div>
+    </div>
+ 
   </div>
 </section>
-
+ 
 <!-- SKILLS -->
 <section id="skills" style="background: var(--bg2); max-width: 100%; padding-left: 4rem; padding-right: 4rem;">
   <div style="max-width: 1200px; margin: 0 auto;">
     <p class="section-label fade-in">Technical Arsenal</p>
     <h2 class="section-title fade-in">Core Skills</h2>
     <p class="section-sub fade-in">End-to-end capabilities across cloud, streaming, batch, and analytics.</p>
-
+ 
     <div class="skills-grid">
       <div class="skill-card fade-in">
         <div class="skill-card-icon" style="background: rgba(0,229,160,0.1);">☁️</div>
@@ -819,6 +868,15 @@
           <span class="skill-pill">Redshift</span><span class="skill-pill">Lambda</span><span class="skill-pill">Kinesis</span>
           <span class="skill-pill">Athena</span><span class="skill-pill">CloudWatch</span><span class="skill-pill">DynamoDB</span>
           <span class="skill-pill">EC2</span><span class="skill-pill">IAM</span><span class="skill-pill">EKS</span>
+          <span class="skill-pill">Step Functions</span>
+        </div>
+      </div>
+      <div class="skill-card fade-in">
+        <div class="skill-card-icon" style="background: rgba(0,184,255,0.1);">🌐</div>
+        <div class="skill-card-title">Cloud · Azure</div>
+        <div class="skill-pills">
+          <span class="skill-pill">Azure Data Factory</span><span class="skill-pill">ADLS Gen2</span>
+          <span class="skill-pill">Azure SQL</span><span class="skill-pill">Microsoft Fabric (building)</span>
         </div>
       </div>
       <div class="skill-card fade-in">
@@ -846,16 +904,17 @@
           <span class="skill-pill">Snowflake</span><span class="skill-pill">Databricks</span>
           <span class="skill-pill">Delta Lake</span><span class="skill-pill">AWS Redshift</span>
           <span class="skill-pill">Oracle SQL</span><span class="skill-pill">MongoDB</span>
-          <span class="skill-pill">Cassandra</span>
+          <span class="skill-pill">Cassandra</span><span class="skill-pill">dbt</span>
+          <span class="skill-pill">Talend</span><span class="skill-pill">Medallion Architecture</span>
         </div>
       </div>
       <div class="skill-card fade-in">
         <div class="skill-card-icon" style="background: rgba(0,184,255,0.1);">🔧</div>
-        <div class="skill-card-title">ETL &amp; Orchestration</div>
+        <div class="skill-card-title">ETL, Orchestration &amp; DevOps</div>
         <div class="skill-pills">
-          <span class="skill-pill">Apache Airflow</span><span class="skill-pill">AWS Glue</span>
+          <span class="skill-pill">Apache Airflow (MWAA)</span><span class="skill-pill">AWS Glue</span>
           <span class="skill-pill">Informatica</span><span class="skill-pill">Airbyte</span>
-          <span class="skill-pill">Azure Data Factory</span>
+          <span class="skill-pill">GitHub Actions</span><span class="skill-pill">Bash/Shell</span>
         </div>
       </div>
       <div class="skill-card fade-in" style="border-color: rgba(124,108,255,0.2);">
@@ -864,6 +923,7 @@
         <div class="skill-pills">
           <span class="skill-pill">Claude API</span><span class="skill-pill">MCP</span>
           <span class="skill-pill">FastMCP</span><span class="skill-pill">RAG</span>
+          <span class="skill-pill">Embeddings</span>
           <span class="skill-pill">LangChain</span><span class="skill-pill">AWS Bedrock</span>
           <span class="skill-pill">GenAI Pipelines</span>
         </div>
@@ -871,13 +931,13 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- PROJECTS -->
 <section id="projects">
   <p class="section-label fade-in">Selected Work</p>
   <h2 class="section-title fade-in">Key Projects</h2>
   <p class="section-sub fade-in">Production systems built at the intersection of healthcare, cloud, and real-time data.</p>
-
+ 
   <div class="projects-grid">
     <div class="project-card fade-in">
       <div class="project-label">Real-Time · Healthcare</div>
@@ -888,7 +948,7 @@
         <span class="tag">Kafka</span><span class="tag">Kinesis</span><span class="tag">PySpark</span><span class="tag blue">EMR</span><span class="tag blue">Lambda</span>
       </div>
     </div>
-
+ 
     <div class="project-card fade-in">
       <div class="project-label">ETL · Claims Processing</div>
       <div class="project-title">Healthcare Claims ETL Framework</div>
@@ -898,7 +958,7 @@
         <span class="tag">PySpark</span><span class="tag">AWS Glue</span><span class="tag blue">Redshift</span><span class="tag blue">Hive</span>
       </div>
     </div>
-
+ 
     <div class="project-card fade-in">
       <div class="project-label">Analytics · Data Modeling</div>
       <div class="project-title">Snowflake Actuarial Data Models</div>
@@ -908,7 +968,7 @@
         <span class="tag">Snowflake</span><span class="tag blue">Star Schema</span><span class="tag purple">Actuarial</span>
       </div>
     </div>
-
+ 
     <div class="project-card fade-in">
       <div class="project-label">Fraud Detection · Streaming</div>
       <div class="project-title">Real-Time Fraud Signal Pipeline</div>
@@ -918,7 +978,7 @@
         <span class="tag">Kafka</span><span class="tag">Apache Flink</span><span class="tag blue">Low-Latency</span>
       </div>
     </div>
-
+ 
     <div class="project-card fade-in">
       <div class="project-label">Infrastructure · DevOps</div>
       <div class="project-title">Containerized ETL Deployment</div>
@@ -928,7 +988,7 @@
         <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag blue">EKS</span><span class="tag blue">CI/CD</span>
       </div>
     </div>
-
+ 
     <div class="project-card fade-in" style="border-color: rgba(124,108,255,0.3); position: relative;">
       <div style="position: absolute; top: 1rem; right: 1rem; font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(124,108,255,0.12); color: #7c6cff; border: 1px solid rgba(124,108,255,0.25); padding: 3px 10px; border-radius: 100px;">Open Source</div>
       <div class="project-label" style="color: #7c6cff;">AI · MCP · Healthcare</div>
@@ -950,14 +1010,14 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- CONTACT -->
 <section id="contact" style="background: var(--bg2); max-width: 100%; padding-left: 4rem; padding-right: 4rem;">
   <div style="max-width: 1200px; margin: 0 auto;">
     <p class="section-label fade-in">Let's Connect</p>
     <h2 class="section-title fade-in">Get in Touch</h2>
-    <p class="section-sub fade-in">Open to senior data engineering, platform, and architecture roles in Austin or remote.</p>
-
+    <p class="section-sub fade-in">Open to data engineering, platform, and architecture roles — available immediately, based in Austin or remote.</p>
+ 
     <div class="contact-grid">
       <div class="contact-info fade-in">
         <div class="contact-item">
@@ -995,8 +1055,15 @@
             <div class="contact-detail-val">M.S. Computer Science · Oklahoma Christian University</div>
           </div>
         </div>
+        <div class="contact-item">
+          <div class="contact-icon">🏅</div>
+          <div class="contact-detail">
+            <div class="contact-detail-label">Certifications</div>
+            <div class="contact-detail-val">MCP: Advanced Topics · Claude Code 101 — Anthropic</div>
+          </div>
+        </div>
       </div>
-
+ 
       <div class="contact-form fade-in">
         <div class="form-group">
           <label class="form-label">Your Name</label>
@@ -1015,10 +1082,10 @@
     </div>
   </div>
 </section>
-
+ 
 <!-- FOOTER -->
 <footer>
-  <div class="footer-copy">© 2025 <span>Vishnuvardhan Kanumuri</span> · Built with purpose, one pipeline at a time.</div>
+  <div class="footer-copy">© 2026 <span>Vishnuvardhan Kanumuri</span> · Built with purpose, one pipeline at a time.</div>
   <div class="footer-links">
     <a href="#hero">Top</a>
     <a href="#experience">Experience</a>
@@ -1026,7 +1093,7 @@
     <a href="#contact">Contact</a>
   </div>
 </footer>
-
+ 
 <script>
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry, i) => {
@@ -1035,9 +1102,9 @@
       }
     });
   }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
+ 
   document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 </script>
-
+ 
 </body>
 </html>
